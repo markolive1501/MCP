@@ -1,0 +1,24 @@
+{
+  "name": "mcp-server-sysinfo",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server providing system information",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "watch": "tsc -w",
+    "test": "vitest run",
+    "sse": "node build/index.js --sse"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.2"
+  }
+}
